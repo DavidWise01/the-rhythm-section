@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 959
+slug  : the-rhythm-section
+seal  : c0cf1cde6c82b2d483302e6907d285a57c1126b3f5d720d44c5207394e430c8c
+prev  : 74f84dccd1d8f87fcf615a76888551e8d718fdd814bbe02600ba1acfe165347f
+link  : c7421c8826302af29b48da8a8b7dc795249cabd6189c77ae60de67eb076d785d
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
